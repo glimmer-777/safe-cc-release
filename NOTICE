@@ -1,0 +1,16 @@
+safe-cc
+Copyright (c) 2026 Claude Cage contributors (MIT, see LICENSE)
+Includes agent-vm, Copyright (c) 2026 Sylvain Zimmer (MIT, see LICENSE).
+
+The bundled Lima, sshocker, gvisor-tap-vsock and pkg/sftp components include
+modifications by agent-vm and Claude Cage contributors; their original license
+headers and notices are retained, and the NOTICE of Lima is reproduced in
+THIRD_PARTY_LICENSES as section 4(d) of the Apache License 2.0 asks.
+
+The desktop bundle additionally includes React, xterm.js, Lucide, noVNC
+(MPL-2.0, including the modifications recorded in the novnc source directory)
+and the separately executed Mihomo core (GPL-3.0), whose corresponding source
+is distributed alongside each release. PDF metadata processing uses pdfcpu,
+hhrutter/tiff and xdg-go/stringprep. Their license texts and notices are in
+THIRD_PARTY_LICENSES and in the licenses directory. The root MIT license does
+not replace these third-party license terms.
