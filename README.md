@@ -15,7 +15,7 @@ safe-cc 是一款面向 Claude 的本地隔离工作台：它在你自己的电�
 
 - **统一工作台**：终端、浏览器、代码编辑器与官方 Claude Desktop 汇集在一个桌面窗口，项目按需共享到环境中。
 - **环境管理**：一键创建、启动、停止和重建 Debian 13 环境；环境工具与组件可独立更新；支持迁移存储位置、导出诊断包。
-- **主机命令行**：安装后在任意目录使用 `safe-cc`——`safe-cc up` 打开或唤回工作台，`safe-cc claude` 在当前项目目录启动 Claude Code，`safe-cc login` 登录账号，`safe-cc doctor` 排查环境问题，`safe-cc update` 升级应用。
+- **主机命令行**：安装后在任意目录使用 `sfcc`——`sfcc up` 打开或唤回工作台，`sfcc claude` 在当前项目目录启动 Claude Code，`sfcc login` 登录账号，`sfcc doctor` 排查环境问题，`sfcc update` 升级应用。
 - **账号与项目**：多账号管理、项目分组与固定；环境内的浏览器登录态与配置在重启后保留。
 - **网络与隔离检查**：启动前核对代理出口、DNS、时区与语言等检查项，关键检查失败或证据不完整时暂停外网。
 - **机器绑定授权**：每个安装实例需要与本机硬件绑定的授权码才能使用。
@@ -25,6 +25,7 @@ safe-cc 是一款面向 Claude 的本地隔离工作台：它在你自己的电�
 <!-- DOWNLOAD_TABLE -->
 | 版本 | 平台 | 文件 | SHA-256 |
 | --- | --- | --- | --- |
+| [1.0.4](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.0.4) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.0.4-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.0.4/safe-cc-1.0.4-windows-amd64-setup.exe) | 487 MB | `bb0e8e26d9fa40cb9dcece507b706883a9857b47ddc7970bc8eecd43bf5043ea` |
 | [1.0.3](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.0.3) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.0.3-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.0.3/safe-cc-1.0.3-windows-amd64-setup.exe) | 454 MB | `d4b747a37510f537aaf2e8e22d92258c3a8f9fa8652b431601138038e1d26833` |
 | [1.0.2](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.0.2) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.0.2-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.0.2/safe-cc-1.0.2-windows-amd64-setup.exe) | 454 MB | `eb86a7ef6ee61ee92118fd158f3a16b272192c02980fc7adf20402c150d8eac7` |
 | [1.0.1](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.0.1) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.0.1-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.0.1/safe-cc-1.0.1-windows-amd64-setup.exe) | 454 MB | `b8b5ece8d35126c7eabdffe31a75b453877e760367b4962cd4956c7bb1c1b6a2` |
@@ -48,12 +49,12 @@ safe-cc 是一款面向 Claude 的本地隔离工作台：它在你自己的电�
 
 ## 授权
 
-safe-cc 按机器授权。首次启动进入授权页，页面会显示本机的机器码（可一键复制，复制失败也可手动抄录）；把机器码提供给软件提供方，取得对应的授权码后填入即可激活。授权码与机器绑定，分为永久授权与限时授权两种。`safe-cc license status` 可随时查看当前授权状态。
+safe-cc 按机器授权。首次启动进入授权页，页面会显示本机的机器码（可一键复制，复制失败也可手动抄录）；把机器码提供给软件提供方，取得对应的授权码后填入即可激活。授权码与机器绑定，分为永久授权与限时授权两种。`sfcc license status` 可随时查看当前授权状态。
 
 ## 升级与自动更新
 
 - **应用内自动更新**：工作台定期在后台检查本仓库。发现新版本后，右下角与侧栏会出现更新按钮：点击下载，下载完成后再次点击，工作台会停止本机环境、交给安装程序静默覆盖安装，然后重新启动。账户、项目、配置与环境磁盘全部保留。
-- **命令行升级**：`safe-cc update --check` 查看是否有新版；`safe-cc update` 下载、校验并确认安装。
+- **命令行升级**：`sfcc update --check` 查看是否有新版；`sfcc update` 下载、校验并确认安装。
 - **手动升级**：下载新版安装包，核对 SHA-256，先保存工作、停止环境并退出 safe-cc，再运行安装器并沿用原安装目录。
 
 更新程序只安装与本仓库公布的 SHA-256 一致、且产品名与版本号匹配的安装包；安装包在下载后、安装前会再次校验。
