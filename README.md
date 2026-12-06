@@ -25,6 +25,7 @@ safe-cc 是一款面向 Claude 的本地隔离工作台：它在你自己的电�
 <!-- DOWNLOAD_TABLE -->
 | 版本 | 平台 | 文件 | SHA-256 |
 | --- | --- | --- | --- |
+| [1.1.0](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.1.0) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.1.0-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.1.0/safe-cc-1.1.0-windows-amd64-setup.exe) | 517 MB | `30fbd6144aaec983d1ce4c76b751f3909bdf64ed2c405b6150258388c14c9540` |
 | [1.0.6](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.0.6) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.0.6-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.0.6/safe-cc-1.0.6-windows-amd64-setup.exe) | 518 MB | `577c06bf1e208ac7142c54215a7dc45d33c944ca14f11a6094768c889af30b4a` |
 | [1.0.5](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.0.5) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.0.5-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.0.5/safe-cc-1.0.5-windows-amd64-setup.exe) | 487 MB | `c3e9b92a047e6d24ba2c577cfa9a6446fa77c75efa2407bb3c303ead014afc3e` |
 | [1.0.4](https://github.com/glimmer-777/safe-cc-release/releases/tag/v1.0.4) | Windows 10 22H2 / 11 x64 | [`safe-cc-1.0.4-windows-amd64-setup.exe`](https://github.com/glimmer-777/safe-cc-release/releases/download/v1.0.4/safe-cc-1.0.4-windows-amd64-setup.exe) | 487 MB | `bb0e8e26d9fa40cb9dcece507b706883a9857b47ddc7970bc8eecd43bf5043ea` |
